@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Muhamad Ikhsan - Data Analyst & Data Scientics">
+    <meta name="keywords" content="Data Analyst, Python Developer, Portfolio, Transjakarta">
+    <meta name="author" content="Muhamad Ikhsan">
+    <title>Muhamad Ikhsan - Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-inner">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+            <p class="loading-text">Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- ========== CURSOR ========== -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-text">MI</span>
+                </a>
+
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-buttons">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-bg"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-up">
+                    <p class="hero-greeting">Hi, saya</p>
+                    <h1 class="hero-title">
+                        <span class="name-highlight">Muhamad Ikhsan</span>
+                    </h1>
+                    <div class="hero-subtitle">
+                        <span class="typing-text"></span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Mahasiswa Teknik Informatika yang berfokus pada Data Engineering dan otomatisasi alur kerja.
+                        Berpengalaman membangun sistem ekstraksi data (ELT) dan otomasi berbasis Python menggunakan
+                        arsitektur State Machine & FIFO Queue untuk mengubah proses manual menjadi sistem yang efisien.
+                        Memiliki rekam jejak dalam meningkatkan produktivitas tim hingga 15 jam per minggu melalui
+                        deteksi anomali otomatis dan integrasi AI pada skala 1.000+ transaksi harian.
+                    </p>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-count="15">0</h3>
+                            <p class="stat-label">Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-count="22">0</h3>
+                            <p class="stat-label">Skills</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Lihat Proyek</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Hubungi Saya</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Jo2205" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/mikhsan22" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:muhikhsan2254@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://wa.me/6281944297518" target="_blank" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image" data-aos="fade-left">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="images/foto_final.png" alt="Muhamad Ikhsan" class="profile-img">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-code"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Data Analysis</span>
+                        </div>
+                        <div class="floating-card card-4">
+                            <i class="fas fa-robot"></i>
+                            <span>AI</span>
+                        </div>
+                        <div class="floating-card card-5">
+                            <i class="fas fa-bolt"></i>
+                            <span>Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">01.</span>
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="about-intro">
+                        Halo! Saya <strong>Muhamad Ikhsan</strong>, mahasiswa Teknik Informatika semester 6 di
+                        Universitas Mercu Buana yang berfokus pada data analysis dan data-driven automation.
+                    </p>
+
+                    <div class="story-highlight">
+                        <div class="story-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Cerita di Balik Proyek</h3>
+                            <p>
+                                Saat magang di <strong>PT Transportasi Jakarta</strong>, saya bertugas menganalisis
+                                transaksi pengguna secara manual untuk menentukan apakah suatu transaksi perlu di-refund
+                                atau tidak. Proses ini sangat memakan waktu, bisa berjam-jam untuk ratusan transaksi.
+                            </p>
+                            <p>
+                                Dari situ saya berpikir: <em>"Kenapa tidak dibuat otomatis?"</em>
+                            </p>
+                            <p>
+                                Dari permasalahan tersebut saya mengembangkan <strong>DDCT Analyzer</strong> — sistem
+                                deteksi Double Deduct berbasis analisis data dan rule-based logic yang mampu memproses
+                                ribuan transaksi dalam hitungan detik. Proses yang sebelumnya membutuhkan waktu
+                                berjam-jam kini dapat diselesaikan secara otomatis dalam hitungan detik.
+                            </p>
+                            <p><strong>Fokus saya adalah membangun solusi analisis data yang praktis, terukur, dan
+                                    berdampak langsung pada efisiensi operasional.</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Pendidikan</h4>
+                                <p>Teknik Informatika, Universitas Mercu Buana</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <h4>Pengalaman</h4>
+                                <p>Data Analyst Intern @ Transjakarta</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Jakarta Pusat, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <h3>Tech Stack yang Saya Gunakan:</h3>
+                        <div class="tech-grid">
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">SQL</span>
+                            <span class="tech-item">PostgreSQL</span>
+                            <span class="tech-item">Pandas</span>
+                            <span class="tech-item">NumPy</span>
+                            <span class="tech-item">Scikit-learn</span>
+                            <span class="tech-item">Streamlit</span>
+                            <span class="tech-item">Flask</span>
+                            <span class="tech-item">Seaborn</span>
+                            <span class="tech-item">Plotly</span>
+                            <span class="tech-item">XGBoost</span>
+                            <span class="tech-item">TensorFlow</span>
+                            <span class="tech-item">Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023</span>
+                                <h4>Berkuliah di Universitas Mercu Buana</h4>
+                                <p>Program Studi Teknik Informatika</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Jul 2025</span>
+                                <h4>Magang di Transjakarta</h4>
+                                <p>Data Analyst Intern</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Sekarang</span>
+                                <h4>16 Projects Diselesaikan</h4>
+                                <p>(Magang & Tugas Akademik)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="achievement-cards">
+                        <div class="achievement-card">
+                            <i class="fas fa-trophy"></i>
+                            <h4>15 Projects</h4>
+                            <p>6 Magang + 9 Personal</p>
+                        </div>
+                        <div class="achievement-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>±15 Jam</h4>
+                            <p>Waktu Dihemat per Minggu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE SECTION ========== -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">02.</span>
+                <h2 class="section-title">Pengalaman</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="experience-content" data-aos="fade-up">
+                <div class="experience-card">
+                    <div class="company-logo">
+                        <img src="images/LogoTransjakarta.png" alt="Transjakarta">
+                    </div>
+                    <div class="experience-details">
+                        <h3 class="job-title">Data Analyst Intern</h3>
+                        <h4 class="company-name">PT Transportasi Jakarta (Transjakarta)</h4>
+                        <p class="job-period">
+                            <i class="fas fa-calendar"></i>
+                            Juli 2025 - Maret 2026
+                        </p>
+                        <p class="job-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Jakarta Timur, Indonesia
+                        </p>
+
+                        <div class="job-description">
+                            <p style="margin-bottom: 1rem; line-height: 1.8;">
+                                Bertanggung jawab mengelola keluhan pelanggan (Voice of Customer) dan menganalisis
+                                laporan transaksi untuk investigasi anomali pembayaran. Secara proaktif berperan sebagai
+                                Solo Developer dalam membangun solusi otomasi end-to-end yang merevolusi alur kerja tim:
+                            </p>
+                            <ul class="achievements-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Sistem Otomasi Proses:</strong> Merancang sistem otomasi data kustom
+                                    berbasis Python menggunakan arsitektur State Machine & FIFO Queue untuk
+                                    menyederhanakan audit tiket dari basis data internal. Berhasil memangkas waktu
+                                    investigasi dari hingga 30 menit menjadi hitungan detik per batch secara instan.
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Integrasi AI & LLM:</strong> Mengintegrasikan Groq AI (LLM) ke dalam mesin
+                                    analisis untuk menerjemahkan algoritma teknis yang kompleks menjadi draf penjelasan
+                                    otomatis yang mudah dipahami bagi tim operasional.
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Verifikasi & Analisis Data:</strong> Mengotomatisasi deteksi anomali dan
+                                    kalkulasi nominal refund guna menyediakan referensi data yang akurat. Inisiatif ini
+                                    secara signifikan meminimalisir risiko kesalahan kalkulasi (human error) dalam
+                                    proses pengisian laporan manual harian.
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>Dampak Bisnis:</strong> Memproses verifikasi untuk 1.000+ transaksi harian
+                                    dan menghemat estimasi sampai dengan 15 jam kerja manual per minggu bagi tim
+                                    internal.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-used">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">SQL(PostgreSQL)</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Streamlit</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">Groq AI</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS SECTION ========== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">03.</span>
+                <h2 class="section-title">Proyek Unggulan</h2>
+                <div class="title-line"></div>
+                <p class="section-description">
+                    6 tools internal selama magang di Transjakarta + 9 personal projects
+                </p>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="project-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="automation">Automation</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: DDCT Analyzer -->
+                <div class="project-card featured" data-category="python ai" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/projects/coba.png" alt="DDCT Analyzer">
+                        <div class="project-overlay">
+                            <a href="images/projects/coba.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label featured-label">Featured Project</span>
+                            <h3 class="project-title">DDCT Analyzer</h3>
+                            <p class="project-subtitle">Rule-Based Detection Engine with AI-Assisted Explanation</p>
+                        </div>
+                        <p class="project-description">
+                            End-to-end system untuk mendeteksi anomali transaksi transportasi publik. Menggunakan
+                            <em>Finite State Machine (FSM)</em> dan <em>FIFO Queue</em>
+                            architecture untuk melacak siklus hidup perjalanan kartu, menoleransi edge-cases (Phantom
+                            OUT, Promo Subsidi dinamis), serta otomatis membatalkan atau merekonsiliasi pembayaran yang
+                            menggantung (Recovery). Terintegrasi dengan PostgreSQL database dan AI (LLM) untuk
+                            menghasilkan draft laporan layanan pelanggan.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-bolt"></i>
+                                <span>Proses ratusan transaksi/detik</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <span>AI-asisten explanation</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Interactive dashboard</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Groq AI</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Plotly</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>8 Minggu Pengembangan</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-code"></i>
+                                <span>5000+ baris (Python & SQL)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 1.5: Automated Weather Data Pipeline -->
+                <div class="project-card project-1-5" data-category="python automation" data-aos="fade-up"
+                    data-aos-delay="50">
+                    <div class="project-image">
+                        <img src="images/projects/airflow.png" alt="Automated Weather Data Pipeline">
+                        <div class="project-overlay">
+                            <a href="images/projects/airflow.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Automated Weather Data Pipeline</h3>
+                            <p class="project-subtitle">End-to-End ELT Pipeline using Airflow & BigQuery</p>
+                        </div>
+                        <p class="project-description">
+                            Sistem <em>batch data pipeline</em> yang berjalan otomatis untuk mengekstraksi riwayat
+                            data cuaca publik secara harian. Menggunakan <strong>Python</strong> untuk menjemput
+                            data dari REST API dan menyimpannya ke <em>Data Lake</em> (<strong>Google Cloud
+                                Storage</strong>). Data kemudian dimuat ke <em>Data Warehouse</em>
+                            (<strong>BigQuery</strong>) dan ditransformasi menggunakan proses <em>SQL ELT</em>
+                            dengan penerapan skema <em>idempotency</em> untuk membentuk tabel
+                            fakta agregasi harian dan per-jam. Seluruh proses diorkestrasi tanpa campur tangan
+                            manusia menggunakan <strong>Apache Airflow</strong> yang berjalan di dalam
+                            <em>environment</em> <strong>Docker Container</strong>.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-bolt"></i>
+                                <span>100% Automated Orchestrator</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-database"></i>
+                                <span>ELT with BigQuery</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fab fa-docker"></i>
+                                <span>Fully Containerized</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Apache Airflow</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Google BigQuery</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>1 Minggu Pengembangan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Ticket Checking System -->
+                <div class="project-card project-2" data-category="web python" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/projects/ticket-system.png" alt="Ticket Checking System">
+                        <div class="project-overlay">
+                            <a href="images/projects/ticket-system.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Ticket Checking System</h3>
+                            <p class="project-subtitle">Full-Stack Web Application</p>
+                        </div>
+                        <p class="project-description">
+                            Aplikasi web interaktif untuk melacak status tiket <em>refund</em> pelanggan
+                            Transjakarta.
+                            Backend dibangun dengan Python Flask yang terintegrasi ke Google Sheets API secara
+                            <em>real-time</em>, dilengkapi sistem optimalisasi performa (JSON-based Caching) untuk
+                            mencegah limitasi API. Frontend didesain responsif menggunakan Tailwind CSS.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Tailwind</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>2 Minggu Pengembangan
+
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Data Extraction Tool -->
+                <div class="project-card project-4" data-category="python automation" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/projects/group.png" alt="Data Extraction">
+                        <div class="project-overlay">
+                            <a href="images/projects/group.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Data Extraction Tool</h3>
+                            <p class="project-subtitle">Automated Excel Processing</p>
+                        </div>
+                        <p class="project-description">
+                            Script Python untuk ekstraksi otomatis nomor kartu dan HP dari 500+ baris Excel.
+                            Mengurangi pekerjaan manual hingga 90% dengan regex-based pattern matching.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Regex</span>
+                            <span class="tech-tag">openpyxl</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: KM GIS Comparison -->
+                <div class="project-card project-5" data-category="python automation" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/projects/giskm.png" alt="KM GIS Comparison">
+                        <div class="project-overlay">
+                            <a href="images/projects/giskm.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">KM GIS Comparison System</h3>
+                            <p class="project-subtitle">Data Validation Tool</p>
+                        </div>
+                        <p class="project-description">
+                            Sistem analisis dan validasi data Kilometer dari GIS dengan KM Baku. Memproses 300+ file
+                            CSV
+                            dengan auto-rename utility (backup & dry-run mode), deteksi duplikat otomatis, dan
+                            penanganan multi-encoding. Normalisasi format Kode Trip (JAK. prefix handling).
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">openpyxl</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>2 hari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Cek No Kartu -->
+                <div class="project-card project-6" data-category="web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/projects/cek-kartu.png" alt="Cek No Kartu">
+                        <div class="project-overlay">
+                            <a href="images/projects/cek-kartu.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Cek No Kartu</h3>
+                            <p class="project-subtitle">Card History Checker</p>
+                        </div>
+                        <p class="project-description">
+                            Web app ringan untuk melacak secara instan riwayat transaksi lengkap kartu Transjakarta.
+                            Terintegrasi langsung dengan <em>Google Sheets API</em> menggunakan <em>Vanilla
+                                JavaScript</em>, dilengkapi fitur <em>Export to CSV</em> dan tampilan dinamis ganda
+                            <em>(Data Table & Mobile Cards view)</em> yang sangat responsif via Tailwind CSS.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Tailwind</span>
+                            <span class="tech-tag">Google Sheets</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>1 hari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Gabung Data -->
+                <div class="project-card project-7" data-category="python automation" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/projects/gabungdata.png" alt="Gabung Data">
+                        <div class="project-overlay">
+                            <a href="images/projects/gabungdata.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Gabung Data Tool</h3>
+                            <p class="project-subtitle">Multi-File Data Merger</p>
+                        </div>
+                        <p class="project-description">
+                            Script Python untuk menggabungkan multiple file data (CSV/Excel) menjadi satu file
+                            terkonsolidasi.
+                            Mendukung berbagai format dan struktur data yang berbeda.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">openpyxl</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-clock"></i>
+                                <span>1 hari</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: SEMAPHORE (Personal Project) -->
+                <div class="project-card" data-category="ai web python" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/projects/Semaphore.png" alt="Semaphore Game">
+                        <div class="project-overlay">
+                            <a href="images/projects/Semaphore.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Tugas Kuliah</span>
+                            <h3 class="project-title">Semaphore Game</h3>
+                            <p class="project-subtitle">AI Pose Detection Game</p>
+                        </div>
+                        <p class="project-description">
+                            Game interaktif tebak huruf semaphore menggunakan kamera dan AI pose detection.
+                            Backend Flask dengan TensorFlow & MediaPipe untuk mendeteksi pose tangan secara
+                            real-time.
+                            Fitur single player, multiplayer, dan practice mode.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-camera"></i>
+                                <span>Real-time pose detection</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span>Single & multiplayer mode</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-brain"></i>
+                                <span>TensorFlow AI model</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">MediaPipe</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Hugging Face</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Tugas Kuliah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: Tije Recomendation System -->
+                <div class="project-card project-9" data-category="python ai" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/projects/rekomendasi_1.png" alt="Tije Recomendation">
+                        <div class="project-overlay">
+                            <a href="images/projects/rekomendasi_1.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/tije-recomendation" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Project Pribadi</span>
+                            <h3 class="project-title">Sistem Rekomendasi Trayek</h3>
+                            <p class="project-subtitle">Machine Learning - Cosine Similarity</p>
+                        </div>
+                        <p class="project-description">
+                            Sistem rekomendasi trayek Transjakarta berbasis data penumpang tahun 2021.
+                            Menggunakan Cosine Similarity untuk menemukan trayek dengan pola penumpang serupa.
+                            Membantu optimalisasi armada dan perencanaan rute.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Cosine Similarity Algorithm</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Data Visualization</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-download"></i>
+                                <span>Export Chart to PNG</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-user"></i>
+                                <span>Project Pribadi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10: CodeIgniter4 Web App -->
+                <div class="project-card project-10" data-category="web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/projects/codeigniter.png" alt="CodeIgniter4 Auth System">
+                        <div class="project-overlay">
+                            <a href="images/projects/codeigniter.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Tugas Kuliah</span>
+                            <h3 class="project-title">Auth System CI4</h3>
+                            <p class="project-subtitle">Login & Register dengan Validation</p>
+                        </div>
+                        <p class="project-description">
+                            Sistem autentikasi lengkap menggunakan CodeIgniter 4 dengan fitur login, register,
+                            dan dashboard. Implementasi form validation kompleks, password hashing,
+                            session management, dan protected routes.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-user-shield"></i>
+                                <span>Login & Register System</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-double"></i>
+                                <span>Complex Form Validation</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-lock"></i>
+                                <span>Password Hashing & Session</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">CodeIgniter 4</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Tugas Kuliah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11: Kecepatan Jalan Jakarta -->
+                <div class="project-card project-11" data-category="python ai" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/projects/kecepatan-jakarta.png" alt="Kecepatan Jalan Jakarta">
+                        <div class="project-overlay">
+                            <a href="images/projects/kecepatan-jakarta.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/kecepatan-jalan-jakarta" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Project Pribadi</span>
+                            <h3 class="project-title">Monitoring Kecepatan Jalan Jakarta</h3>
+                            <p class="project-subtitle">Machine Learning - Random Forest</p>
+                        </div>
+                        <p class="project-description">
+                            Dashboard interaktif untuk monitoring tren kecepatan lalu lintas dan prediksi
+                            kecepatan harian di Jakarta menggunakan Random Forest. Fitur heatmap, visualisasi
+                            per ruas jalan, dan top 5 jalan paling macet.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Traffic Monitoring Dashboard</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Random Forest Prediction</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-th"></i>
+                                <span>Heatmap Visualization</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Seaborn</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-user"></i>
+                                <span>Project Pribadi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12: Prediksi Jenis Kulit -->
+                <div class="project-card project-12" data-category="python ai" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/projects/skin-prediction.png" alt="Prediksi Jenis Kulit">
+                        <div class="project-overlay">
+                            <a href="images/projects/skin-prediction.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/prediksi-jenis-kulit" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Project Pribadi</span>
+                            <h3 class="project-title">Prediksi Jenis Kulit Wajah</h3>
+                            <p class="project-subtitle">Deep Learning - Image Classification</p>
+                        </div>
+                        <p class="project-description">
+                            Aplikasi klasifikasi 7 jenis kulit wajah (Berjerawat, Berminyak, Kering, Normal, dll)
+                            menggunakan Deep Learning dengan TensorFlow. Support multi-image upload dan
+                            visualisasi probabilitas prediksi. Akurasi: 89%.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-images"></i>
+                                <span>Multi-Image Upload</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-pie"></i>
+                                <span>Probability Visualization</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-file-csv"></i>
+                                <span>Export CSV Results</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Keras</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-percentage"></i>
+                                <span>89% Accuracy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 13: Lending Club Analysis -->
+                <div class="project-card project-13 featured" data-category="python ai" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/Rakamin.png" alt="Rakamin Academy Lending Club Analysis">
+                        <img src="images/idxpatners.png" alt="Lending Club Analysis">
+                        <div class="project-overlay">
+                            <a href="images/Rakamin.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/lending-club-analysis" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label">Rakamin x ID/X Partners - Virtual Internship</span>
+                            <h3 class="project-title">Loan Default Prediction</h3>
+                            <p class="project-subtitle">Machine Learning - Credit Risk Analysis</p>
+                        </div>
+                        <p class="project-description">
+                            Proyek <em>Machine Learning end-to-end</em> untuk memprediksi risiko kredit macet
+                            (Default)
+                            berdasarkan 466,285 data pinjaman dari Lending Club. Meliputi proses <em>Exploratory
+                                Data
+                                Analysis (EDA)</em>, rekayasa 15+ fitur baru <em>(Feature Engineering)</em>,
+                            penanganan
+                            <em>class imbalance</em> via SMOTE, hingga evaluasi komparatif multi-model (XGBoost,
+                            LightGBM, Gradient Boosting) yang mencapai skor ROC-AUC 0.68.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-search-dollar"></i>
+                                <span>Exploratory Data Analysis</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-cogs"></i>
+                                <span>Feature Engineering (15+ features)</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-balance-scale"></i>
+                                <span>SMOTE Class Balancing</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">LightGBM</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Plotly</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 14: Hospital Billing Prediction -->
+                <div class="project-card project-14" data-category="python ai" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/projects/hospital-billing.png" alt="Hospital Billing Prediction">
+                        <div class="project-overlay">
+                            <a href="images/projects/hospital-billing.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/hospital-billing-prediction" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Project Pribadi</span>
+                            <h3 class="project-title">Prediksi Biaya Rumah Sakit</h3>
+                            <p class="project-subtitle">Machine Learning - Random Forest Regressor</p>
+                        </div>
+                        <p class="project-description">
+                            Aplikasi prediksi estimasi biaya tagihan pasien rumah sakit berdasarkan data klinis
+                            dan administratif. Menggunakan Random Forest Regressor dengan fitur EDA lengkap dan
+                            interpretasi feature importance.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-notes-medical"></i>
+                                <span>Clinical Data Input</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Feature Importance Analysis</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-calculator"></i>
+                                <span>Real-time Cost Prediction</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Seaborn</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-user"></i>
+                                <span>Project Pribadi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 15: Tije Analysis -->
+                <div class="project-card project-15" data-category="python" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/projects/tije-analysis.png" alt="Tije Analysis">
+                        <div class="project-overlay">
+                            <a href="images/projects/tije-analysis.png" target="_blank" class="overlay-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                            <a href="https://github.com/Jo2205/tije-analysis" class="overlay-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <span class="project-label personal-label">Project Pribadi</span>
+                            <h3 class="project-title">Analisis Penumpang Transjakarta</h3>
+                            <p class="project-subtitle">Exploratory Data Analysis - 2021</p>
+                        </div>
+                        <p class="project-description">
+                            Analisis tren jumlah penumpang Transjakarta per trayek tahun 2021.
+                            Mengidentifikasi trayek terpadat (Blok M-Kota >1 juta/bulan), fluktuasi bulanan,
+                            dan insight untuk perencanaan transportasi.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature-item">
+                                <i class="fas fa-route"></i>
+                                <span>Route Analysis</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Monthly Trend Visualization</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Business Insights</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">Jupyter</span>
+                        </div>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="fas fa-bus"></i>
+                                <span>Data Transjakarta 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS SECTION ========== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">04.</span>
+                <h2 class="section-title">Keahlian & Kompetensi</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="skills-content">
+                <!-- Technical Skills -->
+                <div class="skills-category" data-aos="fade-right">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Technical Skills
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <h4>Python</h4>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>SQL / PostgreSQL</h4>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>Data Analysis</h4>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h4>Statistics</h4>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h4>Data Engineering</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Frameworks -->
+                <div class="tools-section" data-aos="fade-left">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Tools & Frameworks
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+                                alt="Pandas">
+                            <span>Pandas</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
+                                alt="NumPy">
+                            <span>NumPy</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-lightbg.svg"
+                                alt="Seaborn" class="no-filter">
+                            <span>Seaborn</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/plotly.svg"
+                                alt="Plotly">
+                            <span>Plotly</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/scikitlearn.svg"
+                                alt="Scikit-learn">
+                            <span>Scikit-learn</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/XGBoost_logo.png"
+                                alt="XGBoost">
+                            <span>XGBoost</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/microsoft/LightGBM/master/docs/logo/LightGBM_logo_black_text.svg"
+                                alt="LightGBM">
+                            <span>LightGBM</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" alt="Streamlit">
+                            <span>Streamlit</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"
+                                alt="Flask">
+                            <span>Flask</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                alt="Git">
+                            <span>Git</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                alt="GitHub">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg"
+                                alt="TensorFlow">
+                            <span>TensorFlow</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg"
+                                alt="Hugging Face">
+                            <span>Hugging Face</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg"
+                                alt="OpenCV">
+                            <span>OpenCV</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/apacheairflow.svg"
+                                alt="Airflow">
+                            <span>Apache Airflow</span>
+                        </div>
+
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                                alt="Docker">
+                            <span>Docker</span>
+                        </div>
+                        <div class="tool-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"
+                                alt="GCP">
+                            <span>GCP / BigQuery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="soft-skills" data-aos="fade-up">
+                    <h3 class="category-title">
+                        <i class="fas fa-users"></i>
+                        Soft Skills
+                    </h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <h4>Problem Solving</h4>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="fas fa-brain"></i>
+                            <h4>Analytical Thinking</h4>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="fas fa-book-reader"></i>
+                            <h4>Self-Learning</h4>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="fas fa-file-alt"></i>
+                            <h4>Documentation</h4>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Collaboration</h4>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="fas fa-clock"></i>
+                            <h4>Time Management</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-number">05.</span>
+                <h2 class="section-title">Mari Terhubung</h2>
+                <div class="title-line"></div>
+                <p class="section-description">
+                    Tertarik untuk berkolaborasi atau sekadar ngobrol? Hubungi saya!
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <a href="mailto:muhikhsan2254@gmail.com">muhikhsan2254@gmail.com</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <a href="tel:+6281944297518">+62 819-4429-7518</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Jakarta Pusat, Indonesia</p>
+                    </div>
+
+                    <div class="social-links-contact">
+                        <a href="https://github.com/Jo2205" target="_blank" class="social-btn">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/mikhsan22" target="_blank" class="social-btn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/6281944297518" target="_blank" class="social-btn">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" action="https://formspree.io/f/xzdajrog" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nama</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Kirim Pesan</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h3 class="footer-logo">MI</h3>
+                    <p>Designed & Built by Muhamad Ikhsan</p>
+                    <div class="footer-socials">
+                        <a href="https://github.com/Jo2205" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/mikhsan22" target="_blank" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/6281944297518" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Muhamad Ikhsan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="" alt="Project Preview" id="lightboxImage">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Typed.js for typing effect -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
